@@ -112,12 +112,43 @@ section{padding:54px 0}
 h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);margin:12px 0 14px}
 .sub{color:var(--mut);font-size:16.5px;max-width:720px}
 .head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px;flex-wrap:wrap}
+
+/* ---------- Videos / location / lead bar ---------- */
+.videos-sec{background:linear-gradient(180deg,#062a4e,#073763 55%,#0a4a7d);color:#fff}
+.videos-sec .title{color:#fff}.videos-sec .sub{color:#cfe6f7}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.video-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.video-card video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#041e38;display:block}
+.video-card .bd{padding:20px 22px 24px}.video-card small{color:#ffc44d;font-weight:900;letter-spacing:.16em;font-size:11px}
+.video-card h3{color:#fff;font-size:21px;margin:7px 0 8px}.video-card p{color:#cfe6f7;font-size:14.5px;margin-bottom:16px}
+.video-wide{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(7,55,99,.25);border:5px solid #fff;background:#041e38;margin-top:26px}
+.video-wide video{width:100%;aspect-ratio:16/7;object-fit:cover;display:block}
+.video-wide .cap{position:absolute;left:0;right:0;bottom:0;padding:54px 28px 24px;background:linear-gradient(180deg,transparent,rgba(4,30,56,.92));color:#fff;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.video-wide .cap h3{font-size:clamp(22px,3vw,34px)}.video-wide .cap p{color:#dcecf8;max-width:620px}
+.location-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:stretch}
+.map-card{position:relative;border-radius:28px;overflow:hidden;min-height:430px;background:linear-gradient(145deg,#dceefb,#eef8f5);border:1px solid var(--line);box-shadow:0 24px 55px rgba(7,55,99,.14)}
+.map-card:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,102,179,.09) 0 1px,transparent 1px 54px),repeating-linear-gradient(90deg,rgba(0,102,179,.09) 0 1px,transparent 1px 54px)}
+.map-road{position:absolute;background:#fff;border:1px solid #c9ddef;box-shadow:0 4px 14px rgba(7,55,99,.08)}
+.map-pin{position:absolute;left:50%;top:44%;transform:translate(-50%,-100%);z-index:3;text-align:center}
+.map-pin i{display:block;width:54px;height:54px;margin:auto;border-radius:50% 50% 50% 6px;transform:rotate(-45deg);background:linear-gradient(145deg,var(--navy),var(--sky));border:4px solid #fff;box-shadow:0 16px 34px rgba(7,55,99,.35)}
+.map-pin b{display:block;margin-top:12px;background:var(--navy);color:#fff;padding:9px 15px;border-radius:999px;font-size:13px;white-space:nowrap}
+.map-note{position:absolute;z-index:3;left:20px;right:20px;bottom:20px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:18px;padding:16px 18px;color:var(--mut);font-size:14px}
+.map-note b{color:var(--navy)}
+.loc-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:0 24px 55px rgba(7,55,99,.12)}
+.loc-row{display:flex;gap:15px;padding:16px 0;border-bottom:1px solid #edf3f9}.loc-row:last-of-type{border:0}
+.loc-row .ic{flex:0 0 46px;width:46px;height:46px;border-radius:14px;background:#eef6fd;color:var(--blue);display:grid;place-items:center}
+.loc-row b{color:var(--navy);display:block}.loc-row p{color:var(--mut);font-size:14.5px}
+.dummy-tag{display:inline-block;background:#fff3d6;color:#8a5a00;border:1px solid #f5c86b;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:900;letter-spacing:.1em;margin-bottom:12px}
+.lead-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:70;display:none;gap:10px;background:rgba(5,42,78,.96);border:1px solid rgba(245,164,0,.7);padding:10px;border-radius:999px;box-shadow:0 24px 55px rgba(4,30,56,.4)}
+.lead-bar a{color:#fff;font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px;white-space:nowrap}
+.lead-bar a:first-child{background:linear-gradient(135deg,var(--blue),var(--sky))}.lead-bar a:last-child{background:rgba(255,255,255,.12)}
+@media(max-width:900px){.video-grid,.location-grid{grid-template-columns:1fr}.video-wide video{aspect-ratio:16/10}.lead-bar{display:flex;bottom:12px}.wa-float{display:none!important}body{padding-bottom:76px}}
 </style></head><body>
 <div class="demo">DEMO WEBSITE &nbsp;·&nbsp; Create Your Website — <a href="https://wa.me/923114033546">0311 4033546</a></div>
 <div class="demo-wm" aria-hidden="true"><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span></div>
 <header id="header"><div class="nav">
 <a class="logo" href="#top"><img class="logo-img" src="logo.jpg" alt="Techno Pipe Industry logo"><span><b>Techno Pipe</b><span>INDUSTRY</span></span></a>
-<nav class="links"><a href="#systems">Pipe Systems</a><a href="#borewell">Bore Well</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a><a href="#factory">Factory</a></nav>
+<nav class="links"><a href="#systems">Pipe Systems</a><a href="#borewell">Bore Well</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a><a href="#factory">Factory</a><a href="#videos">Videos</a><a href="#location">Location</a></nav>
 <a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20mujhe%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a>
 <button class="burger" id="burger" aria-label="Open menu"><span class="bars"><i></i><i></i><i></i></span></button>
 </div></header>
@@ -147,6 +178,8 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <a class="dlink" href="#factory">Inside Production <span>→</span></a>
 <a class="dlink" href="#quality">Quality &amp; Custom Sizes <span>→</span></a>
 <a class="dlink" href="#faq">Questions &amp; Answers <span>→</span></a>
+<a class="dlink" href="#videos">Watch Videos <span>→</span></a>
+<a class="dlink" href="#location">Factory Location <span>→</span></a>
 <a class="dlink" href="#quote">Get a Quote <span>→</span></a>
 </div>
 <div class="drawer-foot">
@@ -158,7 +191,7 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <span class="pill"><i></i> PURE PVC · FACTORY DIRECT · PAKISTAN</span>
 <h1>Strong pipes.<br><span class="blue">Unbreakable</span> performance.<br>Built for <span class="teal">bore wells</span> &amp; big projects.</h1>
 <p class="lead">Techno Pipe Industry manufactures pure, high-quality PVC pipes for bore wells, water supply, drainage and construction — with custom weight, length and size made to your project, quoted size by size on WhatsApp.</p>
-<div class="cta"><a class="btn wa" href="#quote">Get a Project Quote</a><a class="btn outline" href="#systems">Explore Pipe Systems</a></div>
+<div class="cta"><a class="btn wa" href="#quote">Get a Project Quote</a><a class="btn outline" href="#systems">Explore Pipe Systems</a><a class="btn outline" href="#videos">▶ Watch How It Works</a></div>
 <div class="hero-points">
 <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>Pure material, no filler</span>
 <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>Custom weight &amp; length</span>
@@ -362,6 +395,16 @@ footer .logo b{color:#fff}
 @media(max-width:900px){.detail-hero{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr 1fr}.related-grid{grid-template-columns:1fr 1fr}.custom-box{grid-template-columns:1fr}}
 @media(max-width:600px){.detail-wrap{padding:20px 14px 54px}.detail-info,.detail-sec{padding:23px 19px}.detail-grid,.related-grid{grid-template-columns:1fr}.detail-bar b{display:none}.detail-specs div{flex-direction:column;gap:2px}.detail-specs b{text-align:left}.detail-photo{padding:16px}}
 </style>
+
+<section class="videos-sec" id="videos"><div class="wrap">
+<div class="head rv"><div><div class="eyebrow">Watch Techno Pipe</div><h2 class="title">Factory. Construction.<br>Guidance — in video.</h2></div>
+<p class="sub">Short English ad films for contractors and construction companies. Watch the factory, see pipes on site, then follow the simple guidance to get your factory quote.</p></div>
+<div class="video-grid">
+<article class="video-card rv"><video controls muted loop playsinline preload="metadata" poster="images/factory-extrusion-line.jpg"><source src="videos/factory-ad.mp4" type="video/mp4"></video><div class="bd"><small>FACTORY FILM · ENGLISH</small><h3>Inside Our Factory</h3><p>Pure material, extrusion, measured quality and dispatch — the complete production story in seconds.</p><a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20factory%20video%20dekhi%2C%20pipe%20quote%20chahiye">Get Factory Quote</a></div></article>
+<article class="video-card rv"><video controls muted loop playsinline preload="metadata" poster="images/ig-construction-strength.jpg"><source src="videos/construction-ad.mp4" type="video/mp4"></video><div class="bd"><small>CONSTRUCTION FILM · ENGLISH</small><h3>Built For Construction</h3><p>Bore wells, housing, agriculture and infrastructure — strong pipes where the work happens.</p><a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20main%20contractor%20hun%2C%20BOQ%20quote%20chahiye">Send Your BOQ</a></div></article>
+<article class="video-card rv"><video controls muted loop playsinline preload="metadata" poster="images/product-bore-well-factory.jpg"><source src="videos/guidance.mp4" type="video/mp4"></video><div class="bd"><small>GUIDANCE VIDEO · ENGLISH</small><h3>Watch How It Works</h3><p>Step 1 send sizes. Step 2 factory quote. Step 3 production. Step 4 site delivery. Simple.</p><a class="btn wa" href="#quote">Start With The Quote Form</a></div></article>
+</div></div></section>
+
 <section id="systems"><div class="wrap">
 <div class="head rv"><div><div class="eyebrow">Pipe Systems</div><h2 class="title">Pick the system,<br>then the size &amp; class.</h2></div>
 <p class="sub">Six pipe systems grouped by material and jointing method. Tap a system tab to open it — sizes, classes and jointing are shown clearly, then send your BOQ on WhatsApp for a factory quote.</p></div>
@@ -424,6 +467,8 @@ footer .logo b{color:#fff}
 <div class="con rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20L20 4M4 4h6M4 4v6M20 20h-6M20 20v-6"/></svg></div><h3>Custom Weight, Length &amp; Size</h3><p>Non-standard wall, weight or length for your specification — manufactured on order for project requirements.</p></div>
 <div class="con rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Site-Ready Quality</h3><p>Pure material, uniform wall, unbreakable performance — batch checked before dispatch so site work never stops.</p></div>
 </div>
+
+<div class="video-wide rv"><video controls muted loop playsinline preload="metadata" poster="images/ig-construction-strength.jpg"><source src="videos/construction-ad.mp4" type="video/mp4"></video><div class="cap"><div><h3>Contractors: watch the site film, then send the BOQ.</h3><p>Direct factory rates, custom weight, length and size, batch-checked dispatch for construction companies.</p></div><a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20contractor%20BOQ%20quote%20chahiye">BOQ Quote on WhatsApp</a></div></div>
 <div class="cta rv"><a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20main%20contractor%20hun%2C%20project%20quote%20chahiye">Contractor Project Quote — WhatsApp</a></div>
 </div></section>
 
@@ -451,8 +496,10 @@ footer .logo b{color:#fff}
 <div><b>STEP 04</b><span>Batch checking</span><small>Size and class verified.</small></div>
 <div><b>STEP 05</b><span>Dispatch</span><small>Packed for contractor sites.</small></div>
 </div>
-</div></section>
 
+
+<div class="video-wide rv"><video controls muted loop playsinline preload="metadata" poster="images/factory-extrusion-line.jpg"><source src="videos/factory-ad.mp4" type="video/mp4"></video><div class="cap"><div><h3>Inside production — watch the factory film.</h3><p>Pure compound to extrusion, quality checking to dispatch. Final website will use the factory's own machine footage here.</p></div><a class="btn wa" href="#quote">Quote My Sizes</a></div></div>
+</div></section>
 <section class="soft" id="faq"><div class="wrap">
 <div class="head rv" style="justify-content:center;text-align:center"><div><div class="eyebrow" style="justify-content:center">Questions &amp; Answers</div><h2 class="title">Everything, clearly explained.</h2></div></div>
 <div class="faq rv">
@@ -486,6 +533,25 @@ footer .logo b{color:#fff}
 <button type="button" class="ig-card" data-gallery="9" aria-label="Open full detail"><img src="images/ig-agriculture-solutions.jpg" alt="Agriculture solutions irrigation pipe" loading="lazy"><span>Agriculture Solutions</span><small>Tap for full detail →</small></button>
 </div></div>
 </div></section>
+
+<section id="location"><div class="wrap">
+<div class="head rv"><div><div class="eyebrow">Factory Location &amp; Contact</div><h2 class="title">Visit the factory.<br>Or quote from your site.</h2></div>
+<p class="sub">Demo location details are shown below so contractors can see exactly how the final website will guide visitors, deliveries and enquiries.</p></div>
+<div class="location-grid">
+<div class="map-card rv" aria-label="Demo factory map">
+<div class="map-road" style="left:-5%;top:34%;width:115%;height:34px;transform:rotate(-7deg)"></div>
+<div class="map-road" style="left:58%;top:-5%;width:30px;height:115%;transform:rotate(9deg)"></div>
+<div class="map-road" style="left:-5%;top:72%;width:115%;height:24px;transform:rotate(4deg)"></div>
+<div class="map-pin"><i></i><b>Techno Pipe Industry — DEMO LOCATION</b></div>
+<div class="map-note"><b>Demo map:</b> final website will show the real Google Map pin, factory gate photo and directions here. Tap WhatsApp and we will share the live location.</div>
+</div>
+<div class="loc-card rv"><span class="dummy-tag">DEMO DETAILS — FINAL MEIN ASAL LAGEGA</span>
+<div class="loc-row"><div class="ic">⌖</div><div><b>Factory Address (Demo)</b><p>Techno Pipe Industry, Industrial Area, Main Road,<br>Pakistan — exact address to be confirmed in final website.</p></div></div>
+<div class="loc-row"><div class="ic">◷</div><div><b>Factory Timing (Demo)</b><p>Monday – Saturday: 9:00 AM – 6:00 PM<br>Quote replies on WhatsApp during working hours.</p></div></div>
+<div class="loc-row"><div class="ic">☎</div><div><b>WhatsApp / Call</b><p><a href="https://wa.me/923334506869" style="color:var(--blue);font-weight:800">+92 333 4506869</a><br>Send sizes, BOQ photo or site location for delivery planning.</p></div></div>
+<div class="loc-row"><div class="ic">◎</div><div><b>Instagram</b><p><a href="https://www.instagram.com/techno_pipe_indrustry" style="color:var(--blue);font-weight:800">@techno_pipe_indrustry</a><br>Product posts, pipe photos and factory updates.</p></div></div>
+<div class="cta" style="margin-top:22px"><a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20factory%20location%20aur%20pipe%20quote%20chahiye">Get Location on WhatsApp</a><a class="btn outline" href="#quote">Request a Quote</a></div>
+</div></div></div></section>
 <section class="quote-sec" id="quote"><div class="wrap"><div class="split">
 <div class="rv"><div class="eyebrow">Get a Quote</div>
 <h2 class="title">Send your sizes.<br>Get factory rates.</h2>
@@ -510,7 +576,7 @@ footer .logo b{color:#fff}
 <div><label>Size &amp; class</label><input id="qsize" placeholder="e.g. 6 inch heavy class"></div>
 <div><label>Quantity / Length</label><input id="qqty" placeholder="e.g. 500 ft / 100 lengths"></div>
 <div><label>Custom weight / length?</label><select id="qcustom"><option>Standard</option><option>Custom weight</option><option>Custom length</option><option>Custom size</option></select></div>
-<div class="full"><label>Message</label><textarea id="qmsg" rows="2" placeholder="Project detail, sizes, delivery city..."></textarea></div>
+<div><label>Your WhatsApp number</label><input id="qphone" inputmode="tel" placeholder="e.g. 03xx xxxxxxx"></div><div><label>How urgent?</label><select id="qurgent"><option>Quote first, then decide</option><option>Urgent — site waiting</option><option>This week</option><option>Planning a project</option></select></div><div class="full"><label>Message</label><textarea id="qmsg" rows="2" placeholder="Project detail, sizes, delivery city..."></textarea></div>
 </div>
 <button class="btn wa" style="width:100%;justify-content:center;margin-top:16px;padding:14px" type="submit">Send Enquiry on WhatsApp</button>
 <p style="text-align:center;color:var(--mut);font-size:13px;margin-top:12px">Opens WhatsApp to +92 333 4506869 with your enquiry ready.</p>
@@ -530,8 +596,8 @@ footer .logo b{color:#fff}
 <div><a class="logo" href="#top" style="margin-bottom:16px"><img class="logo-img" src="logo.jpg" alt="Techno Pipe Industry logo"><span><b>Techno Pipe</b><span>INDUSTRY</span></span></a>
 <p style="font-size:14.5px;max-width:300px">Pure, unbreakable PVC pipe systems for bore wells, contractors and construction companies across Pakistan.</p></div>
 <div><b>Pipe Systems</b><a href="#product/bore-well-pvc" data-product="0">Bore Well PVC</a><a href="#product/pvc-u-water-supply" data-product="1">PVC-U Water Supply</a><a href="#product/pe100-pressure-pipe" data-product="2">PE100 Pressure</a><a href="#product/pp-r-hot-cold" data-product="3">PP-R Hot &amp; Cold</a><a href="#product/conduit-cable-protection" data-product="4">Conduit &amp; Drainage</a></div>
-<div><b>Company</b><a href="#borewell">Bore Well First</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a><a href="#faq">Questions &amp; Answers</a></div>
-<div><b>Contact</b><a href="https://wa.me/923334506869">WhatsApp: +92 333 4506869</a><a href="tel:+923334506869">Call: +92 333 4506869</a><a href="https://www.instagram.com/techno_pipe_indrustry">Instagram: @techno_pipe_indrustry</a><a href="#quote">Project &amp; bulk enquiries</a><a href="#quote">Custom size orders</a></div>
+<div><b>Company</b><a href="#borewell">Bore Well First</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a><a href="#faq">Questions &amp; Answers</a><a href="#videos">Videos</a><a href="#location">Location</a></div>
+<div><b>Contact</b><a href="https://wa.me/923334506869">WhatsApp: +92 333 4506869</a><a href="tel:+923334506869">Call: +92 333 4506869</a><a href="https://www.instagram.com/techno_pipe_indrustry">Instagram: @techno_pipe_indrustry</a><a href="#quote">Project &amp; bulk enquiries</a><a href="#quote">Custom size orders</a><a href="#location">Factory location (demo)</a><a href="#videos">Watch factory videos</a></div>
 </div>
 <div class="copy"><span>© Techno Pipe Industry — Demo website</span><span>Create Your Website — 0311 4033546</span></div>
 </div></footer>
@@ -543,6 +609,7 @@ footer .logo b{color:#fff}
 </div></div>
 <div class="detail-wrap" id="detailBody"></div>
 </div>
+<nav class="lead-bar" aria-label="Quick quote"><a href="#quote">Get Factory Quote</a><a href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Us</a></nav>
 <a class="wa-float" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Us</a>
 <script>
 const SYSTEMS=[
@@ -633,6 +700,7 @@ ${d.sizes.map(r=>`<tr><td><b>${r[0]}</b></td><td><span class="pn">${r[1]}</span>
 <div class="detail-sec"><h3>Why this pipe performs</h3><p>Pure, unbreakable quality — made for contractors and construction companies.</p>
 <div class="detail-grid">${d.features.map(f=>`<div class="detail-card"><b>${f[0]}</b><p>${f[1]}</p></div>`).join('')}</div></div>
 <div class="detail-sec"><h3>Where it is used</h3><div class="use-list">${d.uses.map(u=>`<span>${u}</span>`).join('')}</div></div>
+<div class="detail-sec"><h3>Watch how ordering works</h3><p>English guidance video — send sizes, get factory quote, production, site delivery.</p><div class="video-wide" style="margin-top:16px"><video controls muted loop playsinline preload="metadata" poster="images/product-bore-well-factory.jpg"><source src="videos/guidance.mp4" type="video/mp4"></video></div></div>
 <div class="custom-box"><div><h3>Need custom weight, length or size?</h3><p>Send your required size, class, weight, length and quantity — or your full BOQ — on WhatsApp and get a direct factory quote.</p></div><a class="btn wa" href="${waQuote(s.name+' (custom)')}">Custom Quote — WhatsApp</a></div>
 <div class="detail-sec"><h3>Inside production</h3><p>Pure compound, extrusion, cooling, sizing and batch checking — the same factory process behind every length supplied to contractors.</p><div class="detail-grid"><div class="detail-card"><b>Pure material</b><p>Clean compound prepared batch by batch for uniform wall and strength.</p></div><div class="detail-card"><b>Extrusion line</b><p>Pipe formed, vacuum sized and cooled under controlled production.</p></div><div class="detail-card"><b>Measured quality</b><p>Diameter and wall thickness checked before dispatch.</p></div><div class="detail-card"><b>Project dispatch</b><p>Size-wise stock prepared for contractor and construction orders.</p></div></div></div>
 <div class="detail-sec"><h3>More pipe systems</h3><div class="related-grid">
@@ -703,6 +771,6 @@ routeFromHash();
 /* Quote form -> WhatsApp */
 document.getElementById('qform').addEventListener('submit',e=>{e.preventDefault();
 const v=id=>document.getElementById(id).value.trim();
-const lines=['Assalam o Alaikum, Techno Pipe Industry se pipe quote chahiye.','','Name: '+v('qname'),'City/Site: '+v('qcity'),'System: '+v('qsys'),'Size/Class: '+v('qsize'),'Quantity: '+v('qqty'),'Custom: '+v('qcustom'),'Message: '+v('qmsg')];
+const lines=['Assalam o Alaikum, Techno Pipe Industry se pipe quote chahiye.','','Name: '+v('qname'),'City/Site: '+v('qcity'),'System: '+v('qsys'),'Size/Class: '+v('qsize'),'Quantity: '+v('qqty'),'Custom: '+v('qcustom'),'My WhatsApp: '+v('qphone'),'Urgency: '+v('qurgent'),'Message: '+v('qmsg')];
 window.open('https://wa.me/923334506869?text='+encodeURIComponent(lines.join('\n')),'_blank');});
 </script></body></html>
