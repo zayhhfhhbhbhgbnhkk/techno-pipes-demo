@@ -126,12 +126,12 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <a class="dlink" href="#top">Home <span>→</span></a>
 <div class="acc"><button class="acc-btn">Pipe Systems <span class="chev">▾</span></button>
 <div class="acc-panel">
-<a href="#systems" data-tab="0">Bore Well PVC Pipe <small>Casing · Column</small></a>
-<a href="#systems" data-tab="1">PVC-U Water Supply <small>dn20–630</small></a>
-<a href="#systems" data-tab="2">PE100 Pressure Pipe <small>SDR11–26</small></a>
-<a href="#systems" data-tab="3">PP-R Hot &amp; Cold <small>PN20/25</small></a>
-<a href="#systems" data-tab="4">Conduit &amp; Cable Protection <small>Electrical</small></a>
-<a href="#systems" data-tab="5">Drainage &amp; Sewer <small>Large dia</small></a>
+<a href="#product/bore-well-pvc" data-tab="0" data-product="0">Bore Well PVC Pipe <small>Casing · Column</small></a>
+<a href="#product/pvc-u-water-supply" data-tab="1" data-product="1">PVC-U Water Supply <small>dn20–630</small></a>
+<a href="#product/pe100-pressure-pipe" data-tab="2" data-product="2">PE100 Pressure Pipe <small>SDR11–26</small></a>
+<a href="#product/pp-r-hot-cold" data-tab="3" data-product="3">PP-R Hot &amp; Cold <small>PN20/25</small></a>
+<a href="#product/conduit-cable-protection" data-tab="4" data-product="4">Conduit &amp; Cable Protection <small>Electrical</small></a>
+<a href="#product/drainage-sewer" data-tab="5" data-product="5">Drainage &amp; Sewer <small>Large dia</small></a>
 </div></div>
 <div class="acc"><button class="acc-btn">Applications <span class="chev">▾</span></button>
 <div class="acc-panel">
@@ -297,6 +297,47 @@ footer .logo b{color:#fff}
 .ig-card span{display:block;padding:11px 13px;font-size:13px;font-weight:800;color:var(--navy);line-height:1.35}
 @media(max-width:1020px){.ig-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:600px){.ig-grid{grid-template-columns:1fr 1fr;gap:11px}.ig-card span{font-size:12px;padding:9px 10px}}
+/* ---------- Full product detail view ---------- */
+.detail{position:fixed;inset:0;z-index:95;background:#f4f8fc;overflow-y:auto;opacity:0;pointer-events:none;transform:translateY(24px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.detail.open{opacity:1;pointer-events:auto;transform:none}
+.detail-bar{position:sticky;top:0;z-index:3;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);border-top:4px solid var(--amber)}
+.detail-bar-in{max-width:1220px;margin:auto;padding:12px 22px;display:flex;align-items:center;gap:14px}
+.back-btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #bcd4e8;background:#fff;color:var(--navy);border-radius:999px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer;transition:.3s var(--ease)}
+.back-btn:hover{background:var(--navy);color:#fff;transform:translateX(-2px)}
+.detail-bar b{font-family:Archivo;color:var(--navy);margin-right:auto}
+.detail-wrap{max-width:1220px;margin:auto;padding:28px 22px 70px}
+.crumb{font-size:13px;font-weight:700;color:var(--mut);margin-bottom:18px}.crumb span{color:var(--blue)}
+.detail-hero{display:grid;grid-template-columns:.92fr 1.08fr;gap:34px;align-items:start}
+.detail-photo{position:relative;background:linear-gradient(145deg,#0b2a4a,#075985);border-radius:28px;padding:24px;box-shadow:0 26px 56px rgba(7,55,99,.18)}
+.detail-photo img{width:min(100%,380px);margin:auto;aspect-ratio:3/4;object-fit:cover;border-radius:18px;box-shadow:0 20px 42px rgba(0,0,0,.3)}
+.detail-info{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:0 20px 48px rgba(7,55,99,.1)}
+.detail-info h2{font-size:clamp(30px,4vw,46px);color:var(--navy);margin:10px 0 14px}
+.detail-info>p{color:var(--mut);font-size:16.5px}
+.detail-specs{margin:22px 0;border-top:1px solid var(--line)}
+.detail-specs div{display:flex;justify-content:space-between;gap:22px;padding:12px 2px;border-bottom:1px solid #edf3f9;font-size:15px}
+.detail-specs span{color:var(--mut);font-weight:600}.detail-specs b{color:var(--navy);text-align:right}
+.detail-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.detail-sec{margin-top:38px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 16px 40px rgba(7,55,99,.07)}
+.detail-sec h3{font-size:27px;color:var(--navy);margin-bottom:8px}.detail-sec>p{color:var(--mut);margin-bottom:18px}
+.detail-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
+.detail-table{min-width:680px}
+.detail-note{font-size:13.5px;color:var(--mut);margin-top:12px}
+.detail-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.detail-card{background:linear-gradient(160deg,#f2f9ff,#eefaf8);border:1px solid #d7e9f5;border-radius:18px;padding:20px}
+.detail-card b{display:block;font-family:Archivo;color:var(--navy);margin-bottom:7px}.detail-card p{color:var(--mut);font-size:14.5px}
+.use-list{display:flex;flex-wrap:wrap;gap:10px}.use-list span{background:#eef6fd;border:1px solid #cfe4f3;color:var(--navy);font-weight:700;padding:9px 15px;border-radius:999px;font-size:14px}
+.custom-box{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;background:linear-gradient(120deg,var(--navy),var(--blue),var(--teal));color:#fff;border-radius:28px;padding:30px;margin-top:38px}
+.custom-box h3{font-size:28px;margin-bottom:8px}.custom-box p{color:#dff3ff;max-width:720px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.related{border:1.5px solid #d3e4f1;background:#fff;border-radius:18px;padding:18px;text-align:left;font:inherit;cursor:pointer;transition:.3s var(--ease)}
+.related:hover{transform:translateY(-3px);border-color:#8fc3e6;box-shadow:0 16px 32px rgba(7,55,99,.12)}
+.related b{display:block;color:var(--navy);font-family:Archivo}.related span{color:var(--mut);font-size:13.5px;font-weight:600}
+.ig-card{border:0;font:inherit;text-align:left;cursor:pointer;padding:0;width:100%}
+.ig-card small{display:block;padding:0 13px 12px;color:var(--blue);font-size:12px;font-weight:800}
+.use[data-product],.mini[data-product]{cursor:pointer}
+.view-detail{display:inline-flex;margin-top:14px;color:var(--blue);font-weight:900;font-size:14px}
+@media(max-width:900px){.detail-hero{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr 1fr}.related-grid{grid-template-columns:1fr 1fr}.custom-box{grid-template-columns:1fr}}
+@media(max-width:600px){.detail-wrap{padding:20px 14px 54px}.detail-info,.detail-sec{padding:23px 19px}.detail-grid,.related-grid{grid-template-columns:1fr}.detail-bar b{display:none}.detail-specs div{flex-direction:column;gap:2px}.detail-specs b{text-align:left}.detail-photo{padding:16px}}
 </style>
 <section id="systems"><div class="wrap">
 <div class="head rv"><div><div class="eyebrow">Pipe Systems</div><h2 class="title">Pick the system,<br>then the size &amp; class.</h2></div>
@@ -325,14 +366,14 @@ footer .logo b{color:#fff}
 <div class="head rv"><div><div class="eyebrow">Applications</div><h2 class="title">One pipe factory.<br>Every use covered.</h2></div>
 <p class="sub">Researched applications across water, farming, housing and infrastructure — if a line runs underground or inside a building, we pipe it.</p></div>
 <div class="use-grid">
-<div class="use rv"><img src="images/ig-tube-well-boring.jpg" alt="Bore well"><div class="tx"><b>Bore Wells &amp; Tube Wells</b><span>Casing, column &amp; rising lines</span></div></div>
-<div class="use rv"><img src="images/ig-construction-strength.jpg" alt="Construction"><div class="tx"><b>Housing &amp; Construction</b><span>Water, drainage &amp; conduit lines</span></div></div>
-<div class="use rv"><img src="images/ig-agriculture-solutions.jpg" alt="Agriculture"><div class="tx"><b>Agriculture &amp; Irrigation</b><span>Farm water &amp; drip supply mains</span></div></div>
-<div class="use rv"><img src="images/ig-leak-proof.jpg" alt="Infrastructure"><div class="tx"><b>Roads &amp; Infrastructure</b><span>Sewer, storm &amp; cable ducting</span></div></div>
-<div class="use rv"><img src="images/ig-jummah-mubarak.jpg" alt="Factory"><div class="tx"><b>Factories &amp; Plants</b><span>Process water &amp; waste lines</span></div></div>
-<div class="use rv"><img src="images/ig-water-supply-solutions.jpg" alt="Plazas"><div class="tx"><b>Plazas &amp; Buildings</b><span>PP-R hot &amp; cold services</span></div></div>
-<div class="use rv"><img src="images/ig-conduit-use.jpg" alt="Electrical"><div class="tx"><b>Electrical &amp; Telecom</b><span>Buried cable protection</span></div></div>
-<div class="use rv"><img src="images/ig-premium-pvc.jpg" alt="Water supply"><div class="tx"><b>Water Supply Schemes</b><span>Town &amp; colony distribution</span></div></div>
+<div class="use rv" data-product="0" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-tube-well-boring.jpg" alt="Bore well"><div class="tx"><b>Bore Wells &amp; Tube Wells</b><span>Casing, column &amp; rising lines</span></div></div>
+<div class="use rv" data-product="3" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-construction-strength.jpg" alt="Construction"><div class="tx"><b>Housing &amp; Construction</b><span>Water, drainage &amp; conduit lines</span></div></div>
+<div class="use rv" data-product="1" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-agriculture-solutions.jpg" alt="Agriculture"><div class="tx"><b>Agriculture &amp; Irrigation</b><span>Farm water &amp; drip supply mains</span></div></div>
+<div class="use rv" data-product="5" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-leak-proof.jpg" alt="Infrastructure"><div class="tx"><b>Roads &amp; Infrastructure</b><span>Sewer, storm &amp; cable ducting</span></div></div>
+<div class="use rv" data-product="1" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-jummah-mubarak.jpg" alt="Factory"><div class="tx"><b>Factories &amp; Plants</b><span>Process water &amp; waste lines</span></div></div>
+<div class="use rv" data-product="3" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-water-supply-solutions.jpg" alt="Plazas"><div class="tx"><b>Plazas &amp; Buildings</b><span>PP-R hot &amp; cold services</span></div></div>
+<div class="use rv" data-product="4" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-conduit-use.jpg" alt="Electrical"><div class="tx"><b>Electrical &amp; Telecom</b><span>Buried cable protection</span></div></div>
+<div class="use rv" data-product="1" role="button" tabindex="0" aria-label="Open product detail"><img src="images/ig-premium-pvc.jpg" alt="Water supply"><div class="tx"><b>Water Supply Schemes</b><span>Town &amp; colony distribution</span></div></div>
 </div></div></section>
 
 <section id="specs" style="padding-top:0"><div class="wrap">
@@ -391,18 +432,18 @@ footer .logo b{color:#fff}
 </div></div>
 <div class="rv" style="margin-top:44px"><div class="eyebrow">From Our Instagram</div>
 <h2 class="title">Real posts. Real pipes.<br>Straight from our feed.</h2>
-<p class="sub">Our latest product posts from @techno_pipe_indrustry — premium PVC, tube well boring, conduit, agriculture and more.</p>
+<p class="sub">Tap any photo to open its full product detail here on the website — sizes, class, jointing, uses and WhatsApp quote. New posts can be added to this gallery as they come.</p>
 <div class="ig-grid">
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-premium-pvc.jpg" alt="Premium PVC water supply pipe 1 inch to 24 inch" loading="lazy"><span>Premium PVC — 1″ to 24″</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-size-range.jpg" alt="UPVC and PVC pipe size range 1 inch to 24 inch" loading="lazy"><span>Size Range — 1″ to 24″</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-protection-below-surface.jpg" alt="Protection below the surface underground pipe" loading="lazy"><span>Protection Below the Surface</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-water-supply-solutions.jpg" alt="Complete water supply solutions uPVC pipes" loading="lazy"><span>Complete Water Supply Solutions</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-construction-strength.jpg" alt="Construction starts with strength built to last" loading="lazy"><span>Built To Last — Construction</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-tube-well-boring.jpg" alt="Tube well boring high quality uPVC pipes" loading="lazy"><span>Tube Well Boring</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-conduit-use.jpg" alt="Conduit pipe for electrical wiring" loading="lazy"><span>Conduit — Electrical Wiring</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-jummah-mubarak.jpg" alt="Techno Pipe Industry factory pipes" loading="lazy"><span>From Our Factory</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-leak-proof.jpg" alt="Leak proof strong long life pipes" loading="lazy"><span>Leak Proof · Strong · Long Life</span></a>
-<a class="ig-card" href="https://www.instagram.com/techno_pipe_indrustry"><img src="images/ig-agriculture-solutions.jpg" alt="Agriculture solutions irrigation pipe" loading="lazy"><span>Agriculture Solutions</span></a>
+<button type="button" class="ig-card" data-gallery="0" aria-label="Open full detail"><img src="images/ig-premium-pvc.jpg" alt="Premium PVC water supply pipe 1 inch to 24 inch" loading="lazy"><span>Premium PVC — 1″ to 24″</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="1" aria-label="Open full detail"><img src="images/ig-size-range.jpg" alt="UPVC and PVC pipe size range 1 inch to 24 inch" loading="lazy"><span>Size Range — 1″ to 24″</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="2" aria-label="Open full detail"><img src="images/ig-protection-below-surface.jpg" alt="Protection below the surface underground pipe" loading="lazy"><span>Protection Below the Surface</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="3" aria-label="Open full detail"><img src="images/ig-water-supply-solutions.jpg" alt="Complete water supply solutions uPVC pipes" loading="lazy"><span>Complete Water Supply Solutions</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="4" aria-label="Open full detail"><img src="images/ig-construction-strength.jpg" alt="Construction starts with strength built to last" loading="lazy"><span>Built To Last — Construction</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="5" aria-label="Open full detail"><img src="images/ig-tube-well-boring.jpg" alt="Tube well boring high quality uPVC pipes" loading="lazy"><span>Tube Well Boring</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="6" aria-label="Open full detail"><img src="images/ig-conduit-use.jpg" alt="Conduit pipe for electrical wiring" loading="lazy"><span>Conduit — Electrical Wiring</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="7" aria-label="Open full detail"><img src="images/ig-jummah-mubarak.jpg" alt="Techno Pipe Industry factory pipes" loading="lazy"><span>From Our Factory</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="8" aria-label="Open full detail"><img src="images/ig-leak-proof.jpg" alt="Leak proof strong long life pipes" loading="lazy"><span>Leak Proof · Strong · Long Life</span><small>Tap for full detail →</small></button>
+<button type="button" class="ig-card" data-gallery="9" aria-label="Open full detail"><img src="images/ig-agriculture-solutions.jpg" alt="Agriculture solutions irrigation pipe" loading="lazy"><span>Agriculture Solutions</span><small>Tap for full detail →</small></button>
 </div></div>
 </div></section>
 <section class="quote-sec" id="quote"><div class="wrap"><div class="split">
@@ -436,24 +477,32 @@ footer .logo b{color:#fff}
 </form>
 </div>
 <div class="mini-products rv"><h3>Our pipe systems — tap any product to see sizes &amp; class</h3><div class="mini-grid">
-<a class="mini" href="#systems"><i></i><b>Bore Well PVC</b><span>Casing · Column · Heavy class</span></a>
-<a class="mini" href="#systems"><i></i><b>PVC-U Water Supply</b><span>dn20–630 · PN6–PN16</span></a>
-<a class="mini" href="#systems"><i></i><b>PE100 Pressure</b><span>SDR11–26 · Water mains</span></a>
-<a class="mini" href="#systems"><i></i><b>PP-R Hot &amp; Cold</b><span>PN20/25 · Buildings</span></a>
-<a class="mini" href="#systems"><i></i><b>Conduit &amp; Cable</b><span>Electrical · Telecom</span></a>
-<a class="mini" href="#systems"><i></i><b>Drainage &amp; Sewer</b><span>dn110–630 · High stiffness</span></a>
+<a class="mini" href="#product/bore-well-pvc" data-product="0"><i></i><b>Bore Well PVC</b><span>Casing · Column · Heavy class</span></a>
+<a class="mini" href="#product/pvc-u-water-supply" data-product="1"><i></i><b>PVC-U Water Supply</b><span>dn20–630 · PN6–PN16</span></a>
+<a class="mini" href="#product/pe100-pressure-pipe" data-product="2"><i></i><b>PE100 Pressure</b><span>SDR11–26 · Water mains</span></a>
+<a class="mini" href="#product/pp-r-hot-cold" data-product="3"><i></i><b>PP-R Hot &amp; Cold</b><span>PN20/25 · Buildings</span></a>
+<a class="mini" href="#product/conduit-cable-protection" data-product="4"><i></i><b>Conduit &amp; Cable</b><span>Electrical · Telecom</span></a>
+<a class="mini" href="#product/drainage-sewer" data-product="5"><i></i><b>Drainage &amp; Sewer</b><span>dn110–630 · High stiffness</span></a>
 </div></div>
 </div></section>
 
 <footer><div class="wrap"><div class="f-grid">
 <div><a class="logo" href="#top" style="margin-bottom:16px"><img class="logo-img" src="logo.jpg" alt="Techno Pipe Industry logo"><span><b>Techno Pipe</b><span>INDUSTRY</span></span></a>
 <p style="font-size:14.5px;max-width:300px">Pure, unbreakable PVC pipe systems for bore wells, contractors and construction companies across Pakistan.</p></div>
-<div><b>Pipe Systems</b><a href="#systems">Bore Well PVC</a><a href="#systems">PVC-U Water Supply</a><a href="#systems">PE100 Pressure</a><a href="#systems">PP-R Hot &amp; Cold</a><a href="#systems">Conduit &amp; Drainage</a></div>
+<div><b>Pipe Systems</b><a href="#product/bore-well-pvc" data-product="0">Bore Well PVC</a><a href="#product/pvc-u-water-supply" data-product="1">PVC-U Water Supply</a><a href="#product/pe100-pressure-pipe" data-product="2">PE100 Pressure</a><a href="#product/pp-r-hot-cold" data-product="3">PP-R Hot &amp; Cold</a><a href="#product/conduit-cable-protection" data-product="4">Conduit &amp; Drainage</a></div>
 <div><b>Company</b><a href="#borewell">Bore Well First</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a><a href="#faq">Questions &amp; Answers</a></div>
 <div><b>Contact</b><a href="https://wa.me/923334506869">WhatsApp: +92 333 4506869</a><a href="tel:+923334506869">Call: +92 333 4506869</a><a href="https://www.instagram.com/techno_pipe_indrustry">Instagram: @techno_pipe_indrustry</a><a href="#quote">Project &amp; bulk enquiries</a><a href="#quote">Custom size orders</a></div>
 </div>
 <div class="copy"><span>© Techno Pipe Industry — Demo website</span><span>Create Your Website — 0311 4033546</span></div>
 </div></footer>
+<div class="detail" id="detail" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Product detail">
+<div class="detail-bar"><div class="detail-bar-in">
+<button class="back-btn" id="detailBack" type="button">← Back to products</button>
+<b>Techno Pipe Industry — Product Detail</b>
+<a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a>
+</div></div>
+<div class="detail-wrap" id="detailBody"></div>
+</div>
 <a class="wa-float" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Us</a>
 <script>
 const SYSTEMS=[
@@ -470,7 +519,7 @@ stage.innerHTML=SYSTEMS.map((s,i)=>`<article class="tab-panel${i===0?' active':'
 <div class="bd"><h3>${s.name}</h3><p>${s.desc}</p>
 <div class="spec-rows">${s.rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div>
 <div class="chips">${s.chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>
-<a class="btn green" href="https://wa.me/923334506869?text=${encodeURIComponent('Assalam o Alaikum, '+s.name+' ki quote chahiye')}">Get Quote on WhatsApp</a>
+<div class="detail-cta"><button class="btn" type="button" data-open-detail="${i}">View Full Product Detail →</button><a class="btn green" href="https://wa.me/923334506869?text=${encodeURIComponent('Assalam o Alaikum, '+s.name+' ki quote chahiye')}">Get Quote on WhatsApp</a></div>
 </div></article>`).join('');
 const tabBtns=[...document.querySelectorAll('.tab-btn')],panels=[...document.querySelectorAll('.tab-panel')];
 function openTab(i){tabBtns.forEach((b,j)=>b.classList.toggle('active',i===j));panels.forEach((p,j)=>{p.classList.remove('active');if(i===j){void p.offsetWidth;p.classList.add('active')}})}
@@ -501,6 +550,114 @@ setMenu(false);
 addEventListener('scroll',()=>document.getElementById('header').classList.toggle('scrolled',scrollY>10),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* ---------- Full product + gallery detail system ---------- */
+const DETAIL=[
+{slug:"bore-well-pvc",material:"Pure PVC",length:"Standard + custom length",sizes:[["3″","Heavy class","Threaded / socket","Small bore well casing"],["4″","Heavy class","Threaded / socket","Tube well casing & column"],["5″ – 6″","Heavy class","Threaded / socket","Deep bore well"],["8″ – 10″","Heavy class","Threaded / socket","Large tube well / project well"],["12″","Heavy class","Threaded / socket","Bulk & project installations"]],features:[["Deep-well strength","Heavy wall holds earth pressure around the casing."],["Pump-load ready","Column pipe carries pump load without stretching."],["Pure compound","No recycled filler shortcuts, uniform wall."],["Custom made","Weight, length and size manufactured on order."]],uses:["Bore wells","Tube wells","Farm water","Housing water supply","Contractor drilling projects"]},
+{slug:"pvc-u-water-supply",material:"PVC-U",length:"Standard + custom length",sizes:[["dn20 – dn50","PN10 – PN16","Solvent cement","Home water lines"],["dn63 – dn110","PN6 – PN16","Solvent cement","Building & colony supply"],["dn125 – dn250","PN6 – PN12.5","Solvent cement","Irrigation & town mains"],["dn315 – dn450","PN6 – PN10","Solvent cement","Water supply schemes"],["dn500 – dn630","PN6 – PN10","Solvent cement","Large project mains"]],features:[["Full flow","Smooth bore keeps pressure and flow strong."],["No rust, no scaling","Clean cold-water service for decades."],["Easy jointing","Solvent-cement joints, fast site work."],["Custom options","Weight and length on project order."]],uses:["Cold water supply","Irrigation","Housing schemes","Agriculture","Water supply schemes"]},
+{slug:"pe100-pressure-pipe",material:"PE100",length:"Straight length / coil on order",sizes:[["dn20 – dn63","SDR11 – SDR17","Electrofusion","Service & rising lines"],["dn75 – dn160","SDR11 – SDR21","Butt / electrofusion","Project water mains"],["dn180 – dn315","SDR11 – SDR26","Butt fusion","Town & colony mains"],["dn355 – dn630","SDR11 – SDR26","Butt fusion","Large supply projects"],["dn710 – dn1000","SDR11 – SDR26","Butt fusion","Bulk infrastructure mains"]],features:[["Flexible strength","Handles ground movement without cracking."],["Pressure ready","SDR classes matched to your design pressure."],["Fusion joints","Leak-free welded line, joint to joint."],["Project lengths","Cut and supplied to project plan."]],uses:["Water mains","Rising lines","Bore well delivery","Irrigation mains","Infrastructure projects"]},
+{slug:"pp-r-hot-cold",material:"PP-R",length:"Standard + custom length",sizes:[["dn20 – dn32","PN20 / PN25","Heat fusion","Bathroom & kitchen lines"],["dn40 – dn63","PN20 / PN25","Heat fusion","Home & plaza services"],["dn75 – dn110","PN20 / PN25","Heat fusion","Building risers"],["dn125 – dn160","PN20 / PN25","Heat fusion","Large building mains"]],features:[["Hot-water ready","Made for hot and cold building services."],["One solid line","Heat-fusion joints become one piece."],["Leak-free life","No rust, no joint loosening."],["Clean water","Smooth inner wall, hygienic flow."]],uses:["Homes","Plazas","Hotels","Factories","Hot & cold water lines"]},
+{slug:"conduit-cable-protection",material:"PVC conduit",length:"Standard + custom length",sizes:[["dn25 – dn50","Crush resistant","Socket / coupler","Home & building wiring"],["dn63 – dn110","Crush resistant","Socket / coupler","Underground cable runs"],["dn125 – dn160","Crush resistant","Socket / coupler","Power cable ducting"],["dn180 – dn200","Crush resistant","Socket / coupler","Telecom & project ducting"]],features:[["Crush resistant","Strong wall protects buried cable."],["Safe wiring","Insulated path for power lines."],["Smooth pulling","Cable passes without damage."],["Project supply","Bulk lengths for contractors."]],uses:["Electrical wiring","Buried power cable","Telecom lines","Road crossings","Building services"]},
+{slug:"drainage-sewer",material:"PVC drainage",length:"Standard + custom length",sizes:[["dn110 – dn160","High stiffness","Rubber ring / socket","Building drainage"],["dn200 – dn315","High stiffness","Rubber ring / socket","Housing scheme sewer"],["dn355 – dn450","High stiffness","Rubber ring / socket","Road & colony sewer"],["dn500 – dn630","High stiffness","Rubber ring / socket","Large sewer & storm lines"]],features:[["High flow","Large bore moves waste water fast."],["Ring stiffness","Holds shape under soil and road load."],["Tight joints","Rubber-ring sealing, no leakage."],["Long life","No rust, no rot underground."]],uses:["Sewer lines","Storm water","Housing schemes","Roads","Factories"]}
+];
+const GALLERY=[
+{slug:"premium-pvc",title:"Premium PVC — 1″ to 24″",img:"images/ig-premium-pvc.jpg",product:1,desc:"Premium PVC pipe range from 1 inch to 24 inch for water supply and project lines. Pure material, strong wall and factory-direct quotation size by size."},
+{slug:"size-range",title:"Size Range — 1″ to 24″",img:"images/ig-size-range.jpg",product:1,desc:"UPVC / PVC pipe size range 1 inch to 24 inch. Send your required size, class and quantity and get a factory quote for every size."},
+{slug:"protection-below-surface",title:"Protection Below the Surface",img:"images/ig-protection-below-surface.jpg",product:2,desc:"Underground pipe protection for buried water and pressure lines — strong pipes below the surface for a safer tomorrow."},
+{slug:"water-supply-solutions",title:"Complete Water Supply Solutions",img:"images/ig-water-supply-solutions.jpg",product:1,desc:"Complete uPVC water supply solutions for homes, colonies, farms and projects — every size quoted clearly before order."},
+{slug:"built-to-last",title:"Built To Last — Construction",img:"images/ig-construction-strength.jpg",product:3,desc:"Construction starts with strength. Pipe systems for housing, plazas and construction companies, trusted by contractors."},
+{slug:"tube-well-boring",title:"Tube Well Boring",img:"images/ig-tube-well-boring.jpg",product:0,desc:"High-quality uPVC pipes for deep tube well boring — high strength, corrosion resistant, long life and leak-proof performance."},
+{slug:"conduit-electrical",title:"Conduit — Electrical Wiring",img:"images/ig-conduit-use.jpg",product:4,desc:"Conduit pipe for safe electrical wiring in homes, buildings and buried cable runs — premium quality, safe wiring solution."},
+{slug:"from-our-factory",title:"From Our Factory",img:"images/ig-jummah-mubarak.jpg",product:1,desc:"Straight from the Techno Pipe Industry factory — pure pipes, batch checked and ready for contractor and project supply."},
+{slug:"leak-proof-strong",title:"Leak Proof · Strong · Long Life",img:"images/ig-leak-proof.jpg",product:5,desc:"Leak-proof, strong and long-life pipes for drainage, sewer and infrastructure lines under load."},
+{slug:"agriculture-solutions",title:"Agriculture Solutions",img:"images/ig-agriculture-solutions.jpg",product:1,desc:"Agriculture and irrigation pipe solutions for farm water supply — strong, reliable flow season after season."}
+];
+const detailEl=document.getElementById('detail'),detailBody=document.getElementById('detailBody');
+let detailReturn='#systems';
+function waQuote(name){return 'https://wa.me/923334506869?text='+encodeURIComponent('Assalam o Alaikum, '+name+' ki full detail aur quote chahiye. Size/class/quantity main bhej raha hun.')}
+function productDetailHTML(i){
+const s=SYSTEMS[i],d=DETAIL[i];
+const specs=[["Material",d.material],...s.rows,["Length",d.length],["Custom option","Weight, length & size on order"]];
+return `<div class="crumb">Home / Pipe Systems / <span>${s.name}</span></div>
+<div class="detail-hero">
+<div class="detail-photo"><span class="demo-badge">DEMO</span><img src="${s.img}" alt="${s.name}"></div>
+<div class="detail-info"><div class="eyebrow">${s.tag}</div><h2>${s.name}</h2><p>${s.desc}</p>
+<div class="detail-specs">${specs.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div>
+<div class="chips">${s.chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>
+<div class="detail-cta"><a class="btn green" href="${waQuote(s.name)}">Get Quote on WhatsApp</a><a class="btn outline" href="tel:+923334506869">Call +92 333 4506869</a></div>
+</div></div>
+<div class="detail-sec"><h3>Size &amp; class table</h3><p>Pick your size and class, then send quantity on WhatsApp — factory rate is confirmed size by size.</p>
+<div class="detail-table-wrap"><table class="detail-table"><tr><th>Size</th><th>Class / Pressure</th><th>Jointing</th><th>Typical use</th></tr>
+${d.sizes.map(r=>`<tr><td><b>${r[0]}</b></td><td><span class="pn">${r[1]}</span></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}
+</table></div><p class="detail-note">Indicative demo ranges. Exact wall thickness, weight per length and final size list are confirmed on your quote. Custom weight, length and size available on order.</p></div>
+<div class="detail-sec"><h3>Why this pipe performs</h3><p>Pure, unbreakable quality — made for contractors and construction companies.</p>
+<div class="detail-grid">${d.features.map(f=>`<div class="detail-card"><b>${f[0]}</b><p>${f[1]}</p></div>`).join('')}</div></div>
+<div class="detail-sec"><h3>Where it is used</h3><div class="use-list">${d.uses.map(u=>`<span>${u}</span>`).join('')}</div></div>
+<div class="custom-box"><div><h3>Need custom weight, length or size?</h3><p>Send your required size, class, weight, length and quantity — or your full BOQ — on WhatsApp and get a direct factory quote.</p></div><a class="btn green" href="${waQuote(s.name+' (custom)')}">Custom Quote — WhatsApp</a></div>
+<div class="detail-sec"><h3>More pipe systems</h3><div class="related-grid">
+${SYSTEMS.map((x,j)=>j===i?'':`<button type="button" class="related" data-open-detail="${j}"><b>${x.name}</b><span>${x.rows[0][1]} · ${x.rows[1][1]}</span></button>`).join('')}
+</div></div>`;
+}
+function galleryDetailHTML(i){
+const g=GALLERY[i],s=SYSTEMS[g.product],d=DETAIL[g.product];
+return `<div class="crumb">Home / Gallery / <span>${g.title}</span></div>
+<div class="detail-hero">
+<div class="detail-photo"><span class="demo-badge">DEMO</span><img src="${g.img}" alt="${g.title}"></div>
+<div class="detail-info"><div class="eyebrow">Product Photo · Full Detail</div><h2>${g.title}</h2><p>${g.desc}</p>
+<div class="detail-specs">
+<div><span>Related system</span><b>${s.name}</b></div>
+<div><span>Material</span><b>${d.material}</b></div>
+${s.rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}
+<div><span>Custom option</span><b>Weight, length &amp; size on order</b></div></div>
+<div class="detail-cta"><button class="btn" type="button" data-open-detail="${g.product}">Open ${s.name} Detail →</button><a class="btn green" href="${waQuote(g.title)}">Get Quote on WhatsApp</a></div>
+</div></div>
+<div class="detail-sec"><h3>Size &amp; class</h3><p>Same system, full size table — pick size and class, then quote on WhatsApp.</p>
+<div class="detail-table-wrap"><table class="detail-table"><tr><th>Size</th><th>Class / Pressure</th><th>Jointing</th><th>Typical use</th></tr>
+${d.sizes.map(r=>`<tr><td><b>${r[0]}</b></td><td><span class="pn">${r[1]}</span></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}
+</table></div><p class="detail-note">Indicative demo ranges. Exact wall, weight and final list confirmed on quote.</p></div>
+<div class="custom-box"><div><h3>Quote for this product</h3><p>Send size, class and quantity on WhatsApp — direct factory rate, size by size.</p></div><a class="btn green" href="${waQuote(g.title)}">WhatsApp +92 333 4506869</a></div>`;
+}
+function showDetail(html,hash,ret){
+detailReturn=ret||detailReturn;
+detailBody.innerHTML=html;
+detailEl.classList.add('open');detailEl.setAttribute('aria-hidden','false');
+detailEl.scrollTop=0;document.body.style.overflow='hidden';
+if(location.hash!==hash)history.pushState(null,'',hash);
+bindDetailButtons();
+}
+function openProduct(i,ret){showDetail(productDetailHTML(i),'#product/'+DETAIL[i].slug,ret||'#systems')}
+function openGallery(i){showDetail(galleryDetailHTML(i),'#gallery/'+GALLERY[i].slug,'#instagram')}
+function closeDetail(){
+detailEl.classList.remove('open');detailEl.setAttribute('aria-hidden','true');document.body.style.overflow='';
+history.pushState(null,'',detailReturn);
+const t=document.querySelector(detailReturn);if(t)t.scrollIntoView({behavior:'smooth'});
+}
+function bindDetailButtons(){
+detailBody.querySelectorAll('[data-open-detail]').forEach(b=>b.addEventListener('click',()=>openProduct(+b.dataset.openDetail,'#systems')));
+}
+document.getElementById('detailBack').addEventListener('click',closeDetail);
+document.addEventListener('click',e=>{
+const od=e.target.closest('[data-open-detail]');
+if(od&&!detailBody.contains(od)){openProduct(+od.dataset.openDetail,'#systems');return}
+const dp=e.target.closest('[data-product]');
+if(dp){e.preventDefault();openProduct(+dp.dataset.product,'#systems');return}
+const dg=e.target.closest('[data-gallery]');
+if(dg){openGallery(+dg.dataset.gallery)}
+});
+document.querySelectorAll('.use[data-product]').forEach(el=>el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProduct(+el.dataset.product,'#uses')}}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&detailEl.classList.contains('open'))closeDetail()});
+function routeFromHash(){
+const h=location.hash;
+let m=h.match(/^#product\/(.+)$/);
+if(m){const i=DETAIL.findIndex(d=>d.slug===m[1]);if(i>-1){openProduct(i,'#systems');return}}
+m=h.match(/^#gallery\/(.+)$/);
+if(m){const i=GALLERY.findIndex(g=>g.slug===m[1]);if(i>-1){openGallery(i);return}}
+if(detailEl.classList.contains('open')){detailEl.classList.remove('open');document.body.style.overflow=''}
+}
+addEventListener('popstate',routeFromHash);
+addEventListener('hashchange',routeFromHash);
+routeFromHash();
+
 /* Quote form -> WhatsApp */
 document.getElementById('qform').addEventListener('submit',e=>{e.preventDefault();
 const v=id=>document.getElementById(id).value.trim();
