@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-:root{--navy:#073763;--blue:#0066b3;--sky:#0e9bd8;--teal:#00a99d;--ink:#102a43;--mut:#52677a;--line:#dbe7f1;--bg:#f4f8fc;--amber:#f5a400;--wa-navy:#073763;--wa-teal:#00a99d;--ease:cubic-bezier(.22,.9,.28,1)}
+:root{--navy:#073763;--blue:#0066b3;--sky:#0e9bd8;--teal:#00a99d;--ink:#102a43;--mut:#52677a;--line:#dbe7f1;--bg:#f4f8fc;--amber:#f5a400;--wa-navy:#062f57;--wa-blue:#005b9f;--ease:cubic-bezier(.22,.9,.28,1)}
 body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.12;letter-spacing:-.015em}
 img{max-width:100%;display:block}a{text-decoration:none;color:inherit}
@@ -32,9 +32,9 @@ header.scrolled{box-shadow:0 12px 34px rgba(7,55,99,.14)}
 .btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff!important;padding:14px 25px;border-radius:999px;font-weight:800;font-size:15px;border:0;cursor:pointer;box-shadow:0 12px 26px rgba(0,102,179,.3);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(0,102,179,.38)}
 .btn:active{transform:translateY(0) scale(.98)}
-.btn.green{background:linear-gradient(135deg,var(--wa-navy) 0%,#0066b3 52%,var(--wa-teal) 125%);border:1px solid rgba(245,164,0,.72);box-shadow:0 12px 26px rgba(7,55,99,.3),inset 0 1px 0 rgba(255,255,255,.28)}
-.btn.green:before,.wa-float:before{content:"";width:19px;height:19px;flex:0 0 19px;background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat}
-.btn.green:hover{box-shadow:0 18px 34px rgba(0,102,179,.38),0 0 0 3px rgba(245,164,0,.16)}
+.btn.wa{background:linear-gradient(135deg,#052a4e 0%,#073763 48%,#005b9f 100%);border:1px solid rgba(245,164,0,.85);box-shadow:0 12px 28px rgba(5,42,78,.34),inset 0 1px 0 rgba(255,255,255,.25);letter-spacing:.01em}
+.btn.wa:before,.wa-float:before{content:"";width:19px;height:19px;flex:0 0 19px;background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.btn.wa:hover{box-shadow:0 18px 34px rgba(0,102,179,.38),0 0 0 3px rgba(245,164,0,.16)}
 .btn.outline{background:#fff;color:var(--navy)!important;border:1.5px solid #bcd4e8;box-shadow:none}
 .burger{width:52px;height:52px;border-radius:14px;border:1.5px solid #bcd4e8;background:#fff;cursor:pointer;display:grid;place-items:center;transition:border-color .3s,background .3s,transform .3s var(--ease);flex:0 0 auto}
 .burger:hover{border-color:var(--blue);background:#eef6fd}
@@ -118,7 +118,7 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <header id="header"><div class="nav">
 <a class="logo" href="#top"><img class="logo-img" src="logo.jpg" alt="Techno Pipe Industry logo"><span><b>Techno Pipe</b><span>INDUSTRY</span></span></a>
 <nav class="links"><a href="#systems">Pipe Systems</a><a href="#borewell">Bore Well</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a><a href="#factory">Factory</a></nav>
-<a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20mujhe%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a>
+<a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20mujhe%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a>
 <button class="burger" id="burger" aria-label="Open menu"><span class="bars"><i></i><i></i><i></i></span></button>
 </div></header>
 <div class="overlay" id="overlay"></div>
@@ -150,7 +150,7 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <a class="dlink" href="#quote">Get a Quote <span>→</span></a>
 </div>
 <div class="drawer-foot">
-<a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20mujhe%20pipe%20ki%20quote%20chahiye">WhatsApp: +92 333 4506869</a>
+<a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20mujhe%20pipe%20ki%20quote%20chahiye">WhatsApp: +92 333 4506869</a>
 <p>Factory rates, quoted size by size</p>
 </div></aside>
 <div class="hero" id="top"><div class="hero-in">
@@ -158,7 +158,7 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <span class="pill"><i></i> PURE PVC · FACTORY DIRECT · PAKISTAN</span>
 <h1>Strong pipes.<br><span class="blue">Unbreakable</span> performance.<br>Built for <span class="teal">bore wells</span> &amp; big projects.</h1>
 <p class="lead">Techno Pipe Industry manufactures pure, high-quality PVC pipes for bore wells, water supply, drainage and construction — with custom weight, length and size made to your project, quoted size by size on WhatsApp.</p>
-<div class="cta"><a class="btn green" href="#quote">Get a Project Quote</a><a class="btn outline" href="#systems">Explore Pipe Systems</a></div>
+<div class="cta"><a class="btn wa" href="#quote">Get a Project Quote</a><a class="btn outline" href="#systems">Explore Pipe Systems</a></div>
 <div class="hero-points">
 <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>Pure material, no filler</span>
 <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>Custom weight &amp; length</span>
@@ -287,7 +287,7 @@ footer a{color:#a9cbe2;display:block;padding:4px 0;font-size:14.5px;transition:.
 footer a:hover{color:#fff;padding-left:6px}
 footer .logo b{color:#fff}
 .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:22px;font-size:13.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--wa-navy) 0%,#0066b3 52%,var(--wa-teal) 125%);border:1px solid rgba(245,164,0,.78);color:#fff;font-weight:800;padding:15px 22px;border-radius:999px;box-shadow:0 18px 38px rgba(7,55,99,.42),inset 0 1px 0 rgba(255,255,255,.3);transition:.35s var(--ease);animation:floaty 5s ease-in-out infinite}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,#052a4e 0%,#073763 52%,#005b9f 100%);border:1px solid rgba(245,164,0,.9);color:#fff;font-weight:800;padding:13px 19px;font-size:14.5px;border-radius:999px;box-shadow:0 18px 38px rgba(7,55,99,.42),inset 0 1px 0 rgba(255,255,255,.3);transition:.35s var(--ease);animation:floaty 5s ease-in-out infinite}
 .wa-float:hover{transform:translateY(-3px) scale(1.03)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -324,15 +324,15 @@ footer .logo b{color:#fff}
 .detail{position:fixed;inset:0;z-index:95;background:#f4f8fc;overflow-y:auto;opacity:0;pointer-events:none;transform:translateY(24px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
 .detail.open{opacity:1;pointer-events:auto;transform:none}
 .detail-bar{position:sticky;top:0;z-index:3;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);border-top:4px solid var(--amber)}
-.detail-bar-in{max-width:1220px;margin:auto;padding:12px 22px;display:flex;align-items:center;gap:14px}
-.back-btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #bcd4e8;background:#fff;color:var(--navy);border-radius:999px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer;transition:.3s var(--ease)}
-.back-btn:hover{background:var(--navy);color:#fff;transform:translateX(-2px)}
+.detail-bar-in{max-width:1220px;margin:auto;padding:8px 22px;display:flex;align-items:center;gap:12px}
+.back-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #c7dcee;background:#f7fbfe;color:var(--navy);border-radius:10px;padding:7px 12px;font:inherit;font-size:13.5px;line-height:1;font-weight:700;cursor:pointer;transition:.25s var(--ease);box-shadow:none}
+.back-btn:hover{background:#eaf4fc;border-color:#9fc6e4;color:#052a4e;transform:none}
 .detail-bar b{font-family:Archivo;color:var(--navy);margin-right:auto}
 .detail-wrap{max-width:1220px;margin:auto;padding:28px 22px 70px}
 .crumb{font-size:13px;font-weight:700;color:var(--mut);margin-bottom:18px}.crumb span{color:var(--blue)}
 .detail-hero{display:grid;grid-template-columns:.92fr 1.08fr;gap:34px;align-items:start}
 .detail-photo{position:relative;background:linear-gradient(145deg,#0b2a4a,#075985);border-radius:28px;padding:24px;box-shadow:0 26px 56px rgba(7,55,99,.18)}
-.detail-photo img{width:min(100%,380px);margin:auto;aspect-ratio:3/4;object-fit:cover;border-radius:18px;box-shadow:0 20px 42px rgba(0,0,0,.3)}
+.detail-photo img.main{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px;box-shadow:0 20px 42px rgba(0,0,0,.3)}.detail-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.detail-thumbs button{padding:0;border:2px solid transparent;border-radius:13px;overflow:hidden;background:#fff;cursor:pointer;transition:.25s}.detail-thumbs button.active,.detail-thumbs button:hover{border-color:var(--amber);transform:translateY(-2px)}.detail-thumbs img{width:100%;height:78px;object-fit:cover}.detail-thumbs span{display:block;padding:6px 4px;font:800 10.5px Inter;color:var(--navy);letter-spacing:.04em;text-transform:uppercase}
 .detail-info{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:0 20px 48px rgba(7,55,99,.1)}
 .detail-info h2{font-size:clamp(30px,4vw,46px);color:var(--navy);margin:10px 0 14px}
 .detail-info>p{color:var(--mut);font-size:16.5px}
@@ -382,7 +382,7 @@ footer .logo b{color:#fff}
 <div><h3>Pure material, unbreakable wall</h3><p>No recycled filler shortcuts. Pure PVC compound, uniform wall thickness and impact strength you can test on site.</p></div></div>
 <div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20L20 4M4 4h6M4 4v6M20 20h-6M20 20v-6"/></svg></div>
 <div><h3>Custom weight, length &amp; size</h3><p>Project needs a heavier wall, a longer length or a non-standard size? We manufacture to your specification on order.</p></div></div>
-<div class="cta"><a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20bore%20well%20pipe%20ki%20quote%20chahiye">Bore Well Quote on WhatsApp</a></div>
+<div class="cta"><a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20bore%20well%20pipe%20ki%20quote%20chahiye">Bore Well Quote on WhatsApp</a></div>
 </div></div></div></section>
 
 <section id="uses"><div class="wrap">
@@ -424,7 +424,7 @@ footer .logo b{color:#fff}
 <div class="con rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20L20 4M4 4h6M4 4v6M20 20h-6M20 20v-6"/></svg></div><h3>Custom Weight, Length &amp; Size</h3><p>Non-standard wall, weight or length for your specification — manufactured on order for project requirements.</p></div>
 <div class="con rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Site-Ready Quality</h3><p>Pure material, uniform wall, unbreakable performance — batch checked before dispatch so site work never stops.</p></div>
 </div>
-<div class="cta rv"><a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20main%20contractor%20hun%2C%20project%20quote%20chahiye">Contractor Project Quote — WhatsApp</a></div>
+<div class="cta rv"><a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20main%20contractor%20hun%2C%20project%20quote%20chahiye">Contractor Project Quote — WhatsApp</a></div>
 </div></section>
 
 <section id="quality"><div class="wrap">
@@ -468,7 +468,7 @@ footer .logo b{color:#fff}
 <h2 class="title">Techno Pipe Industry,<br>as you see us on Instagram.</h2>
 <p class="sub" style="margin-bottom:24px">Follow our official Instagram for product updates, pipe photos and project work from Techno Pipe Industry.</p>
 <div class="cta"><a class="btn" href="https://www.instagram.com/techno_pipe_indrustry">Follow @techno_pipe_indrustry</a>
-<a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a></div>
+<a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a></div>
 </div></div>
 <div class="rv" style="margin-top:44px"><div class="eyebrow">From Our Instagram</div>
 <h2 class="title">Real posts. Real pipes.<br>Straight from our feed.</h2>
@@ -512,7 +512,7 @@ footer .logo b{color:#fff}
 <div><label>Custom weight / length?</label><select id="qcustom"><option>Standard</option><option>Custom weight</option><option>Custom length</option><option>Custom size</option></select></div>
 <div class="full"><label>Message</label><textarea id="qmsg" rows="2" placeholder="Project detail, sizes, delivery city..."></textarea></div>
 </div>
-<button class="btn green" style="width:100%;justify-content:center;margin-top:16px;padding:14px" type="submit">Send Enquiry on WhatsApp</button>
+<button class="btn wa" style="width:100%;justify-content:center;margin-top:16px;padding:14px" type="submit">Send Enquiry on WhatsApp</button>
 <p style="text-align:center;color:var(--mut);font-size:13px;margin-top:12px">Opens WhatsApp to +92 333 4506869 with your enquiry ready.</p>
 </form>
 </div>
@@ -537,21 +537,21 @@ footer .logo b{color:#fff}
 </div></footer>
 <div class="detail" id="detail" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Product detail">
 <div class="detail-bar"><div class="detail-bar-in">
-<button class="back-btn" id="detailBack" type="button">← Back to products</button>
+<button class="back-btn" id="detailBack" type="button"><span aria-hidden="true">←</span> Back</button>
 <b>Techno Pipe Industry — Product Detail</b>
-<a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a>
+<a class="btn wa" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a>
 </div></div>
 <div class="detail-wrap" id="detailBody"></div>
 </div>
 <a class="wa-float" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20pipe%20ki%20quote%20chahiye">WhatsApp Us</a>
 <script>
 const SYSTEMS=[
-{tag:"BORE WELL · TUBE WELL",name:"Bore Well PVC Pipe",img:"images/ig-tube-well-boring.jpg",desc:"Casing and column pipe for deep bore wells and tube wells. Heavy wall, tight threading, built to hold earth pressure season after season — our main focus, presented first.",rows:[["Size range","3″ – 12″ casing / column"],["Class","Heavy class"],["Jointing","Threaded / socket"],["Custom","Weight, length & size on order"]],chips:["Casing pipe","Column pipe","Heavy class","Deep well","Unbreakable"]},
-{tag:"COLD WATER · IRRIGATION",name:"PVC-U Water Supply",img:"images/ig-water-supply-solutions.jpg",desc:"Cold water supply and low-pressure irrigation pipe, solvent-cement jointed. Smooth bore, full flow, no rust, no scaling, long service life for homes and farms.",rows:[["Size range","dn20 – dn630"],["Pressure class","PN6 – PN16"],["Jointing","Solvent cement"],["Main use","Cold water, irrigation"]],chips:["dn20–630","PN6–PN16","Solvent joint","Full flow"]},
-{tag:"PE100 · PRESSURE MAINS",name:"PE100 Pressure Pipe",img:"images/ig-protection-below-surface.jpg",desc:"PE100 pressure pipe for water mains, rising lines and project supply. Flexible, crack-resistant and ideal where ground movement is expected.",rows:[["Size range","dn20 – dn1000"],["Pressure class","SDR26 – SDR11"],["Jointing","Butt / electrofusion"],["Main use","Water mains, rising lines"]],chips:["PE100","SDR11–SDR26","dn20–1000","Flexible"]},
-{tag:"HOT & COLD · BUILDINGS",name:"PP-R Hot & Cold System",img:"images/ig-premium-pvc.jpg",desc:"Hot and cold water lines inside homes, plazas and factories. Heat-fusion joints that become one solid line — leak-free for decades.",rows:[["Size range","dn20 – dn160"],["Pressure class","PN20 / PN25"],["Jointing","Heat fusion"],["Main use","Building hot & cold water"]],chips:["Hot water","Fusion joint","PN20 / PN25","Leak-free"]},
-{tag:"ELECTRICAL · TELECOM",name:"Conduit & Cable Protection",img:"images/ig-conduit-use.jpg",desc:"Conduit and cable-protection pipe for buried power and communication lines. Crush-resistant wall keeps cables safe underground.",rows:[["Size range","dn25 – dn200"],["Class","Crush resistant"],["Jointing","Socket / coupler"],["Main use","Power & telecom cable"]],chips:["Electrical","Telecom","Buried cable","Crush resistant"]},
-{tag:"DRAINAGE · SEWER",name:"Drainage & Sewer Pipe",img:"images/ig-leak-proof.jpg",desc:"Soil, waste and sewer lines for housing schemes, roads and factories. High flow capacity with strong ring stiffness under load.",rows:[["Size range","dn110 – dn630"],["Class","High stiffness"],["Jointing","Rubber ring / socket"],["Main use","Sewer, storm water"]],chips:["Sewer","Storm water","Large dia","High stiffness"]}
+{tag:"BORE WELL · TUBE WELL",name:"Bore Well PVC Pipe",img:"images/product-bore-well-factory.jpg",customerImg:"images/ig-tube-well-boring.jpg",desc:"Casing and column pipe for deep bore wells and tube wells. Heavy wall, tight threading, built to hold earth pressure season after season — our main focus, presented first.",rows:[["Size range","3″ – 12″ casing / column"],["Class","Heavy class"],["Jointing","Threaded / socket"],["Custom","Weight, length & size on order"]],chips:["Casing pipe","Column pipe","Heavy class","Deep well","Unbreakable"]},
+{tag:"COLD WATER · IRRIGATION",name:"PVC-U Water Supply",img:"images/product-pvc-u-factory.jpg",customerImg:"images/ig-water-supply-solutions.jpg",desc:"Cold water supply and low-pressure irrigation pipe, solvent-cement jointed. Smooth bore, full flow, no rust, no scaling, long service life for homes and farms.",rows:[["Size range","dn20 – dn630"],["Pressure class","PN6 – PN16"],["Jointing","Solvent cement"],["Main use","Cold water, irrigation"]],chips:["dn20–630","PN6–PN16","Solvent joint","Full flow"]},
+{tag:"PE100 · PRESSURE MAINS",name:"PE100 Pressure Pipe",img:"images/product-pe100-factory.jpg",customerImg:"images/ig-protection-below-surface.jpg",desc:"PE100 pressure pipe for water mains, rising lines and project supply. Flexible, crack-resistant and ideal where ground movement is expected.",rows:[["Size range","dn20 – dn1000"],["Pressure class","SDR26 – SDR11"],["Jointing","Butt / electrofusion"],["Main use","Water mains, rising lines"]],chips:["PE100","SDR11–SDR26","dn20–1000","Flexible"]},
+{tag:"HOT & COLD · BUILDINGS",name:"PP-R Hot & Cold System",img:"images/product-ppr-factory.jpg",customerImg:"images/ig-premium-pvc.jpg",desc:"Hot and cold water lines inside homes, plazas and factories. Heat-fusion joints that become one solid line — leak-free for decades.",rows:[["Size range","dn20 – dn160"],["Pressure class","PN20 / PN25"],["Jointing","Heat fusion"],["Main use","Building hot & cold water"]],chips:["Hot water","Fusion joint","PN20 / PN25","Leak-free"]},
+{tag:"ELECTRICAL · TELECOM",name:"Conduit & Cable Protection",img:"images/product-conduit-factory.jpg",customerImg:"images/ig-conduit-use.jpg",desc:"Conduit and cable-protection pipe for buried power and communication lines. Crush-resistant wall keeps cables safe underground.",rows:[["Size range","dn25 – dn200"],["Class","Crush resistant"],["Jointing","Socket / coupler"],["Main use","Power & telecom cable"]],chips:["Electrical","Telecom","Buried cable","Crush resistant"]},
+{tag:"DRAINAGE · SEWER",name:"Drainage & Sewer Pipe",img:"images/product-drainage-factory.jpg",customerImg:"images/ig-leak-proof.jpg",desc:"Soil, waste and sewer lines for housing schemes, roads and factories. High flow capacity with strong ring stiffness under load.",rows:[["Size range","dn110 – dn630"],["Class","High stiffness"],["Jointing","Rubber ring / socket"],["Main use","Sewer, storm water"]],chips:["Sewer","Storm water","Large dia","High stiffness"]}
 ];
 const stage=document.getElementById('tabStage');
 stage.innerHTML=SYSTEMS.map((s,i)=>`<article class="tab-panel${i===0?' active':''}">
@@ -559,7 +559,7 @@ stage.innerHTML=SYSTEMS.map((s,i)=>`<article class="tab-panel${i===0?' active':'
 <div class="bd"><h3>${s.name}</h3><p>${s.desc}</p>
 <div class="spec-rows">${s.rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div>
 <div class="chips">${s.chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>
-<div class="detail-cta"><button class="btn" type="button" data-open-detail="${i}">View Full Product Detail →</button><a class="btn green" href="https://wa.me/923334506869?text=${encodeURIComponent('Assalam o Alaikum, '+s.name+' ki quote chahiye')}">Get Quote on WhatsApp</a></div>
+<div class="detail-cta"><button class="btn" type="button" data-open-detail="${i}">View Full Product Detail →</button><a class="btn wa" href="https://wa.me/923334506869?text=${encodeURIComponent('Assalam o Alaikum, '+s.name+' ki quote chahiye')}">Get Quote on WhatsApp</a></div>
 </div></article>`).join('');
 const tabBtns=[...document.querySelectorAll('.tab-btn')],panels=[...document.querySelectorAll('.tab-panel')];
 function openTab(i){tabBtns.forEach((b,j)=>b.classList.toggle('active',i===j));panels.forEach((p,j)=>{p.classList.remove('active');if(i===j){void p.offsetWidth;p.classList.add('active')}})}
@@ -620,11 +620,11 @@ const s=SYSTEMS[i],d=DETAIL[i];
 const specs=[["Material",d.material],...s.rows,["Length",d.length],["Custom option","Weight, length & size on order"]];
 return `<div class="crumb">Home / Pipe Systems / <span>${s.name}</span></div>
 <div class="detail-hero">
-<div class="detail-photo"><span class="demo-badge">DEMO</span><img src="${s.img}" alt="${s.name}"></div>
+<div class="detail-photo"><span class="demo-badge">DEMO</span><img class="main" id="detailMainImg" src="${s.img}" alt="${s.name} inside the factory"><div class="detail-thumbs"><button type="button" class="active" data-detail-img="${s.img}"><img src="${s.img}" alt=""><span>Factory view</span></button><button type="button" data-detail-img="${s.customerImg}"><img src="${s.customerImg}" alt=""><span>Customer post</span></button><button type="button" data-detail-img="images/factory-quality-check.jpg"><img src="images/factory-quality-check.jpg" alt=""><span>Quality check</span></button></div></div>
 <div class="detail-info"><div class="eyebrow">${s.tag}</div><h2>${s.name}</h2><p>${s.desc}</p>
 <div class="detail-specs">${specs.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div>
 <div class="chips">${s.chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>
-<div class="detail-cta"><a class="btn green" href="${waQuote(s.name)}">Get Quote on WhatsApp</a><a class="btn outline" href="tel:+923334506869">Call +92 333 4506869</a></div>
+<div class="detail-cta"><a class="btn wa" href="${waQuote(s.name)}">Get Quote on WhatsApp</a><a class="btn outline" href="tel:+923334506869">Call +92 333 4506869</a></div>
 </div></div>
 <div class="detail-sec"><h3>Size &amp; class table</h3><p>Pick your size and class, then send quantity on WhatsApp — factory rate is confirmed size by size.</p>
 <div class="detail-table-wrap"><table class="detail-table"><tr><th>Size</th><th>Class / Pressure</th><th>Jointing</th><th>Typical use</th></tr>
@@ -633,7 +633,8 @@ ${d.sizes.map(r=>`<tr><td><b>${r[0]}</b></td><td><span class="pn">${r[1]}</span>
 <div class="detail-sec"><h3>Why this pipe performs</h3><p>Pure, unbreakable quality — made for contractors and construction companies.</p>
 <div class="detail-grid">${d.features.map(f=>`<div class="detail-card"><b>${f[0]}</b><p>${f[1]}</p></div>`).join('')}</div></div>
 <div class="detail-sec"><h3>Where it is used</h3><div class="use-list">${d.uses.map(u=>`<span>${u}</span>`).join('')}</div></div>
-<div class="custom-box"><div><h3>Need custom weight, length or size?</h3><p>Send your required size, class, weight, length and quantity — or your full BOQ — on WhatsApp and get a direct factory quote.</p></div><a class="btn green" href="${waQuote(s.name+' (custom)')}">Custom Quote — WhatsApp</a></div>
+<div class="custom-box"><div><h3>Need custom weight, length or size?</h3><p>Send your required size, class, weight, length and quantity — or your full BOQ — on WhatsApp and get a direct factory quote.</p></div><a class="btn wa" href="${waQuote(s.name+' (custom)')}">Custom Quote — WhatsApp</a></div>
+<div class="detail-sec"><h3>Inside production</h3><p>Pure compound, extrusion, cooling, sizing and batch checking — the same factory process behind every length supplied to contractors.</p><div class="detail-grid"><div class="detail-card"><b>Pure material</b><p>Clean compound prepared batch by batch for uniform wall and strength.</p></div><div class="detail-card"><b>Extrusion line</b><p>Pipe formed, vacuum sized and cooled under controlled production.</p></div><div class="detail-card"><b>Measured quality</b><p>Diameter and wall thickness checked before dispatch.</p></div><div class="detail-card"><b>Project dispatch</b><p>Size-wise stock prepared for contractor and construction orders.</p></div></div></div>
 <div class="detail-sec"><h3>More pipe systems</h3><div class="related-grid">
 ${SYSTEMS.map((x,j)=>j===i?'':`<button type="button" class="related" data-open-detail="${j}"><b>${x.name}</b><span>${x.rows[0][1]} · ${x.rows[1][1]}</span></button>`).join('')}
 </div></div>`;
@@ -649,13 +650,13 @@ return `<div class="crumb">Home / Gallery / <span>${g.title}</span></div>
 <div><span>Material</span><b>${d.material}</b></div>
 ${s.rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}
 <div><span>Custom option</span><b>Weight, length &amp; size on order</b></div></div>
-<div class="detail-cta"><button class="btn" type="button" data-open-detail="${g.product}">Open ${s.name} Detail →</button><a class="btn green" href="${waQuote(g.title)}">Get Quote on WhatsApp</a></div>
+<div class="detail-cta"><button class="btn" type="button" data-open-detail="${g.product}">Open ${s.name} Detail →</button><a class="btn wa" href="${waQuote(g.title)}">Get Quote on WhatsApp</a></div>
 </div></div>
 <div class="detail-sec"><h3>Size &amp; class</h3><p>Same system, full size table — pick size and class, then quote on WhatsApp.</p>
 <div class="detail-table-wrap"><table class="detail-table"><tr><th>Size</th><th>Class / Pressure</th><th>Jointing</th><th>Typical use</th></tr>
 ${d.sizes.map(r=>`<tr><td><b>${r[0]}</b></td><td><span class="pn">${r[1]}</span></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}
 </table></div><p class="detail-note">Indicative demo ranges. Exact wall, weight and final list confirmed on quote.</p></div>
-<div class="custom-box"><div><h3>Quote for this product</h3><p>Send size, class and quantity on WhatsApp — direct factory rate, size by size.</p></div><a class="btn green" href="${waQuote(g.title)}">WhatsApp +92 333 4506869</a></div>`;
+<div class="custom-box"><div><h3>Quote for this product</h3><p>Send size, class and quantity on WhatsApp — direct factory rate, size by size.</p></div><a class="btn wa" href="${waQuote(g.title)}">WhatsApp +92 333 4506869</a></div>`;
 }
 function showDetail(html,hash,ret){
 detailReturn=ret||detailReturn;
@@ -673,6 +674,7 @@ history.pushState(null,'',detailReturn);
 const t=document.querySelector(detailReturn);if(t)t.scrollIntoView({behavior:'smooth'});
 }
 function bindDetailButtons(){
+detailBody.querySelectorAll('[data-detail-img]').forEach(b=>b.addEventListener('click',()=>{const m=document.getElementById('detailMainImg');if(m)m.src=b.dataset.detailImg;detailBody.querySelectorAll('[data-detail-img]').forEach(x=>x.classList.toggle('active',x===b))}));
 detailBody.querySelectorAll('[data-open-detail]').forEach(b=>b.addEventListener('click',()=>openProduct(+b.dataset.openDetail,'#systems')));
 }
 document.getElementById('detailBack').addEventListener('click',closeDetail);
