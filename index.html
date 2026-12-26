@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-:root{--navy:#073763;--blue:#0066b3;--sky:#0e9bd8;--teal:#00a99d;--ink:#102a43;--mut:#52677a;--line:#dbe7f1;--bg:#f4f8fc;--amber:#f5a400;--green:#1faa55;--ease:cubic-bezier(.22,.9,.28,1)}
+:root{--navy:#073763;--blue:#0066b3;--sky:#0e9bd8;--teal:#00a99d;--ink:#102a43;--mut:#52677a;--line:#dbe7f1;--bg:#f4f8fc;--amber:#f5a400;--wa-navy:#073763;--wa-teal:#00a99d;--ease:cubic-bezier(.22,.9,.28,1)}
 body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.12;letter-spacing:-.015em}
 img{max-width:100%;display:block}a{text-decoration:none;color:inherit}
@@ -32,7 +32,9 @@ header.scrolled{box-shadow:0 12px 34px rgba(7,55,99,.14)}
 .btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff!important;padding:14px 25px;border-radius:999px;font-weight:800;font-size:15px;border:0;cursor:pointer;box-shadow:0 12px 26px rgba(0,102,179,.3);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(0,102,179,.38)}
 .btn:active{transform:translateY(0) scale(.98)}
-.btn.green{background:linear-gradient(135deg,#128c43,#25d366);box-shadow:0 12px 26px rgba(37,211,102,.32)}
+.btn.green{background:linear-gradient(135deg,var(--wa-navy) 0%,#0066b3 52%,var(--wa-teal) 125%);border:1px solid rgba(245,164,0,.72);box-shadow:0 12px 26px rgba(7,55,99,.3),inset 0 1px 0 rgba(255,255,255,.28)}
+.btn.green:before,.wa-float:before{content:"";width:19px;height:19px;flex:0 0 19px;background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.btn.green:hover{box-shadow:0 18px 34px rgba(0,102,179,.38),0 0 0 3px rgba(245,164,0,.16)}
 .btn.outline{background:#fff;color:var(--navy)!important;border:1.5px solid #bcd4e8;box-shadow:none}
 .burger{width:52px;height:52px;border-radius:14px;border:1.5px solid #bcd4e8;background:#fff;cursor:pointer;display:grid;place-items:center;transition:border-color .3s,background .3s,transform .3s var(--ease);flex:0 0 auto}
 .burger:hover{border-color:var(--blue);background:#eef6fd}
@@ -115,7 +117,7 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <div class="demo-wm" aria-hidden="true"><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span><span>DEMO</span></div>
 <header id="header"><div class="nav">
 <a class="logo" href="#top"><img class="logo-img" src="logo.jpg" alt="Techno Pipe Industry logo"><span><b>Techno Pipe</b><span>INDUSTRY</span></span></a>
-<nav class="links"><a href="#systems">Pipe Systems</a><a href="#borewell">Bore Well</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a></nav>
+<nav class="links"><a href="#systems">Pipe Systems</a><a href="#borewell">Bore Well</a><a href="#contractors">For Contractors</a><a href="#specs">Specifications</a><a href="#uses">Applications</a><a href="#factory">Factory</a></nav>
 <a class="btn green" href="https://wa.me/923334506869?text=Assalam%20o%20Alaikum%2C%20mujhe%20pipe%20ki%20quote%20chahiye">WhatsApp Quote</a>
 <button class="burger" id="burger" aria-label="Open menu"><span class="bars"><i></i><i></i><i></i></span></button>
 </div></header>
@@ -142,6 +144,7 @@ h2.title{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--navy);marg
 <a class="dlink" href="#borewell">Bore Well First <span>→</span></a>
 <a class="dlink" href="#contractors">For Contractors &amp; Construction <span>→</span></a>
 <a class="dlink" href="#specs">Specifications <span>→</span></a>
+<a class="dlink" href="#factory">Inside Production <span>→</span></a>
 <a class="dlink" href="#quality">Quality &amp; Custom Sizes <span>→</span></a>
 <a class="dlink" href="#faq">Questions &amp; Answers <span>→</span></a>
 <a class="dlink" href="#quote">Get a Quote <span>→</span></a>
@@ -284,12 +287,32 @@ footer a{color:#a9cbe2;display:block;padding:4px 0;font-size:14.5px;transition:.
 footer a:hover{color:#fff;padding-left:6px}
 footer .logo b{color:#fff}
 .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:22px;font-size:13.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;background:linear-gradient(135deg,#128c43,#25d366);color:#fff;font-weight:800;padding:15px 22px;border-radius:999px;box-shadow:0 18px 38px rgba(37,211,102,.45);transition:.35s var(--ease);animation:floaty 5s ease-in-out infinite}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--wa-navy) 0%,#0066b3 52%,var(--wa-teal) 125%);border:1px solid rgba(245,164,0,.78);color:#fff;font-weight:800;padding:15px 22px;border-radius:999px;box-shadow:0 18px 38px rgba(7,55,99,.42),inset 0 1px 0 rgba(255,255,255,.3);transition:.35s var(--ease);animation:floaty 5s ease-in-out infinite}
 .wa-float:hover{transform:translateY(-3px) scale(1.03)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media(max-width:1020px){.links{display:none}.hero-grid,.split{grid-template-columns:1fr}.tab-panel.active{grid-template-columns:1fr}.tab-panel .ph{min-height:350px}.con-grid{grid-template-columns:1fr 1fr}.use-grid,.steps{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.f-grid{grid-template-columns:1fr 1fr}section{padding:64px 0}.hero-in{padding-top:52px}.hero-photo{width:min(100%,350px)}}
 @media(max-width:600px){.con-grid,.use-grid,.steps,.fgrid{grid-template-columns:1fr}.nav .btn{display:none}.logo b{font-size:17px}.mark{width:46px;height:46px}.fc1{left:12px}.fc2{right:12px}.tab-panel .bd{padding:26px 22px}.form-card{padding:24px}.split .photo img{width:min(100%,280px)}.stats{grid-template-columns:1fr 1fr}}
+/* ---------- Inside the factory: real production story ---------- */
+.factory{background:linear-gradient(180deg,#f4f9fd,#fff)}
+.factory-lead{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(7,55,99,.22);border:5px solid #fff;background:#0b2a4a}
+.factory-lead img{width:100%;aspect-ratio:16/8.2;object-fit:cover}
+.factory-lead:after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(180deg,transparent,rgba(3,31,58,.9))}
+.factory-caption{position:absolute;z-index:2;left:28px;right:28px;bottom:24px;color:#fff;display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.factory-caption small{display:block;color:#ffc44d;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:11px;margin-bottom:6px}
+.factory-caption h3{font-size:clamp(23px,3vw,36px);max-width:650px}
+.factory-caption p{max-width:520px;color:#dcecf8;font-size:14.5px}
+.factory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:22px}
+.factory-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 16px 38px rgba(7,55,99,.11);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.factory-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(7,55,99,.18)}
+.factory-card .ph{position:relative;overflow:hidden}.factory-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .7s var(--ease)}.factory-card:hover img{transform:scale(1.035)}
+.factory-card .num{position:absolute;left:14px;top:14px;background:rgba(7,55,99,.9);color:#fff;border:1px solid rgba(245,164,0,.75);border-radius:999px;padding:6px 11px;font:900 11px Archivo;letter-spacing:.14em}
+.factory-card .bd{padding:21px 22px 23px}.factory-card h3{color:var(--navy);font-size:20px;margin-bottom:8px}.factory-card p{color:var(--mut);font-size:14.5px}
+.factory-points{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.factory-points span{background:#eef6fd;color:#14517f;border:1px solid #d5e7f5;border-radius:999px;padding:5px 9px;font-size:11.5px;font-weight:800}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:24px;background:linear-gradient(120deg,#073763,#0066b3 58%,#008f86);border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(7,55,99,.22)}
+.process div{padding:20px 18px;color:#fff;border-left:1px solid rgba(255,255,255,.16)}.process div:first-child{border-left:0}.process b{display:block;color:#ffc44d;font:900 12px Archivo;letter-spacing:.16em;margin-bottom:6px}.process span{font-weight:800;line-height:1.35;display:block}.process small{color:#cfe5f5;line-height:1.45;display:block;margin-top:5px}
+@media(max-width:900px){.factory-grid{grid-template-columns:1fr}.factory-lead img{aspect-ratio:4/3}.factory-caption{left:20px;right:20px;bottom:18px;display:block}.factory-caption p{margin-top:7px}.process{grid-template-columns:1fr 1fr}.process div{border-top:1px solid rgba(255,255,255,.16)}}
+@media(max-width:600px){.process{grid-template-columns:1fr}.factory-lead{border-radius:22px;border-width:3px}.factory-caption h3{font-size:24px}.wa-float{right:14px;bottom:14px;padding:13px 18px}}
 .ig-grid{display:grid;grid-template-columns:repeat(5,minmax(0,210px));justify-content:center;gap:16px;margin-top:28px}
 .ig-card{display:block;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 14px 32px rgba(7,55,99,.14);text-decoration:none;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .ig-card:hover{transform:translateY(-5px);box-shadow:0 22px 42px rgba(7,55,99,.2)}
@@ -412,6 +435,23 @@ footer .logo b{color:#fff}
 <div class="step rv"><div class="n">03</div><h3>Custom production</h3><p>Standard stock dispatched fast; custom weight, length and size made on order.</p></div>
 <div class="step rv"><div class="n">04</div><h3>Delivery to site</h3><p>Batch-checked pipe, packed and planned for your site schedule.</p></div>
 </div></div></section>
+
+<section class="factory" id="factory"><div class="wrap">
+<div class="head rv"><div><div class="eyebrow">Inside Production</div><h2 class="title">From pure material<br>to site-ready pipe.</h2></div><p class="sub">Machines, material, checking and dispatch — the complete factory story behind every Techno Pipe, presented with the same detailing contractors expect before they place a project order.</p></div>
+<figure class="factory-lead rv"><img src="images/factory-extrusion-line.jpg" alt="PVC pipe extrusion production line inside a modern factory" loading="lazy"><span class="demo-badge">DEMO</span><figcaption class="factory-caption"><div><small>01 · Extrusion Line</small><h3>Pipe is formed, cooled and sized in one controlled line.</h3></div><p>Material feeding, extrusion, vacuum sizing, cooling and haul-off work together so diameter and wall stay uniform from the first length to the last.</p></figcaption></figure>
+<div class="factory-grid">
+<article class="factory-card rv"><div class="ph"><img src="images/factory-pure-material.jpg" alt="Pure PVC material prepared before pipe production" loading="lazy"><span class="num">02 · MATERIAL</span></div><div class="bd"><h3>Pure compound, prepared first</h3><p>Clean PVC compound is checked and prepared before production, supporting the pure-quality and unbreakable performance Techno Pipe is known for.</p><div class="factory-points"><span>Pure material</span><span>Batch preparation</span><span>Consistent wall</span></div></div></article>
+<article class="factory-card rv"><div class="ph"><img src="images/factory-quality-check.jpg" alt="Worker measuring PVC pipe diameter and wall thickness" loading="lazy"><span class="num">03 · QUALITY CHECK</span></div><div class="bd"><h3>Diameter and wall, measured</h3><p>Finished pipe is checked for size and wall thickness before dispatch, so the class quoted on WhatsApp is the class delivered to site.</p><div class="factory-points"><span>Size check</span><span>Wall thickness</span><span>Batch checked</span></div></div></article>
+<article class="factory-card rv"><div class="ph"><img src="images/factory-pipe-warehouse.jpg" alt="PVC pipes stacked by size in factory warehouse ready for dispatch" loading="lazy"><span class="num">04 · STOCK &amp; DISPATCH</span></div><div class="bd"><h3>Stacked by size, ready for projects</h3><p>Bore well, water supply, drainage and conduit lengths are organised for contractor BOQs, bulk orders and custom weight, length and size production.</p><div class="factory-points"><span>Bulk ready</span><span>Custom orders</span><span>Site delivery</span></div></div></article>
+</div>
+<div class="process rv" aria-label="Techno Pipe production process">
+<div><b>STEP 01</b><span>Pure compound</span><small>Material prepared for strength.</small></div>
+<div><b>STEP 02</b><span>Extrusion</span><small>Pipe formed to required size.</small></div>
+<div><b>STEP 03</b><span>Cooling &amp; sizing</span><small>Diameter and wall controlled.</small></div>
+<div><b>STEP 04</b><span>Batch checking</span><small>Size and class verified.</small></div>
+<div><b>STEP 05</b><span>Dispatch</span><small>Packed for contractor sites.</small></div>
+</div>
+</div></section>
 
 <section class="soft" id="faq"><div class="wrap">
 <div class="head rv" style="justify-content:center;text-align:center"><div><div class="eyebrow" style="justify-content:center">Questions &amp; Answers</div><h2 class="title">Everything, clearly explained.</h2></div></div>
